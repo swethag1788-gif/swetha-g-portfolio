@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWETHA G — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="portal-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#home" class="brand mono">SWETHA G <span class="muted">/ PORTFOLIO</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn mono" aria-label="Toggle Dark/Light mode">
+        LIGHT
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <p class="micro-label mono">[01] — B.COM · PSGR KRISHNAMMAL COLLEGE</p>
+        <h1 class="display-title">
+          ASPIRING<br />
+          CHARTERED<br />
+          ACCOUNTANT
+        </h1>
+        <p class="hero-bio">
+          I am Swetha G, a first-year B.Com student focused on commerce, accounting, and continuous learning—driven by discipline, leadership, and competitive sports.
+        </p>
+        <p class="motto mono">“Dream It. Learn It. Achieve It.”</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">Explore Work</a>
+          <a href="./assets/Swetha_G_Resume.pdf" download class="btn btn-ghost">Download Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-frame" id="portrait-portal">
+          <img src="./assets/swetha-g.jpeg" alt="Portrait of Swetha G" class="portrait-img" />
+          <div class="badge-stack">
+            <span class="glass-pill mono">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Coimbatore, India
+            </span>
+            <span class="glass-pill mono">
+              <span class="status-dot"></span>
+              Available for opportunities
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work-section">
+      <div class="section-head">
+        <div>
+          <p class="micro-label mono">[02] — SELECTED HIGHLIGHTS</p>
+          <h2 class="section-title">WORK &amp; MILESTONES</h2>
+        </div>
+        <div class="rail-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button class="pill-tab active mono" data-filter="All">All</button>
+            <button class="pill-tab mono" data-filter="Commerce">Commerce</button>
+            <button class="pill-tab mono" data-filter="Sports">Sports</button>
+            <button class="pill-tab mono" data-filter="Design">Design</button>
+          </div>
+          <div class="arrow-group">
+            <button id="rail-prev" class="circle-btn" aria-label="Previous">&lt;</button>
+            <button id="rail-next" class="circle-btn" aria-label="Next">&gt;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-rail" id="project-rail"></div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="section-head">
+        <div>
+          <p class="micro-label mono">[03] — PROFILE &amp; CAPABILITIES</p>
+          <h2 class="section-title">EDUCATION, SKILLS &amp; GOALS</h2>
+        </div>
+      </div>
+
+      <div class="editorial-grid">
+        <article class="card">
+          <p class="micro-label mono">CAREER OBJECTIVE</p>
+          <p class="card-body">
+            To build a successful career in commerce and accounting by continuously learning, developing professional skills, and gaining practical knowledge, with the ambition of becoming a qualified Chartered Accountant.
+          </p>
+          <div class="divider"></div>
+          <p class="micro-label mono">EDUCATION</p>
+          <p class="card-heading">PSGR Krishnammal College for Women</p>
+          <p class="muted mono">Bachelor of Commerce (B.Com) — First Year</p>
+        </article>
+
+        <article class="card">
+          <p class="micro-label mono">ACHIEVEMENTS &amp; CERTIFICATIONS</p>
+          <ul class="clean-list">
+            <li><span class="mono muted">01</span> Second Prize — National-Level Yoga Competition</li>
+            <li><span class="mono muted">02</span> Third Prize — District-Level Yoga Competition</li>
+            <li><span class="mono muted">03</span> Tally Prime Training — Certificate Received</li>
+            <li><span class="mono muted">04</span> Online Courses — Additional Learning</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="micro-label mono">CORE SKILLS</p>
+          <div class="tag-cloud">
+            <span class="tag mono">Communication</span>
+            <span class="tag mono">Leadership</span>
+            <span class="tag mono">Time Management</span>
+            <span class="tag mono">Creativity</span>
+            <span class="tag mono">MS PowerPoint</span>
+            <span class="tag mono">Tally Prime</span>
+            <span class="tag mono">Canva</span>
+          </div>
+          <div class="divider"></div>
+          <p class="micro-label mono">EXTRACURRICULAR &amp; HOBBIES</p>
+          <p class="card-body muted-text">
+            Quiz competitions, seminars &amp; workshops, project presentations, community volunteering, badminton, yoga, and reading.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-box">
+        <div>
+          <p class="micro-label mono">[04] — GET IN TOUCH</p>
+          <h2 class="section-title">CONNECT &amp; COLLABORATE</h2>
+          <p class="card-body muted-text">
+            Open to internships, academic collaborations, seminars, and commerce projects.
+          </p>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/swethag2008" target="_blank" rel="noopener" class="social-link mono">LinkedIn ↗</a>
+            <a href="https://github.com/swetha-g-placeholder" target="_blank" rel="noopener" class="social-link mono">GitHub ↗ <span id="gh-badge" class="muted">[repos: —]</span></a>
+            <a href="mailto:swetha.g1788@gmail.com" class="social-link mono">Email ↗</a>
+            <a href="tel:+916281383741" class="social-link mono">+91 6281383741</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button id="open-wa-modal" class="btn btn-primary">Message on WhatsApp</button>
+          <a href="./assets/Swetha_G_Resume.pdf" download class="btn btn-ghost">Download Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© 2026 SWETHA G</span>
+    <span>COIMBATORE, INDIA · RUST/WASM SHADER EDITION</span>
+    <a href="https://www.linkedin.com/in/swethag2008" target="_blank" rel="noopener">LINKEDIN ↗</a>
+  </footer>
+
+  <div id="case-modal" class="modal-backdrop" hidden>
+    <div class="modal-card">
+      <button id="close-case-modal" class="modal-close mono" aria-label="Close">ESC / CLOSE ×</button>
+      <p id="modal-meta" class="micro-label mono"></p>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-desc" class="card-body"></p>
+      <div id="modal-tags" class="tag-cloud"></div>
+    </div>
+  </div>
+
+  <div id="wa-modal" class="modal-backdrop" hidden>
+    <div class="modal-card">
+      <button id="close-wa-modal" class="modal-close mono" aria-label="Close">CLOSE ×</button>
+      <p class="micro-label mono">DIRECT WHATSAPP</p>
+      <h3 class="modal-title">Send a Quick Note</h3>
+      <textarea id="wa-note" rows="3" class="wa-input" placeholder="Hi Swetha, I saw your portfolio and would like to connect."></textarea>
+      <button id="send-wa-btn" class="btn btn-primary">Open WhatsApp ↗</button>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
