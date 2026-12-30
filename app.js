@@ -1,6 +1,6 @@
 // Minimal JS glue for Rust/WASM Cosmic Portal Tunnel + UI interactions
 const WHATSAPP_NUMBER = "916281383741";
-const GITHUB_USERNAME = "swetha-g-placeholder";
+const GITHUB_USERNAME = "swethag1788-gif";
 
 const PROJECTS = [
   {
