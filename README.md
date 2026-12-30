@@ -25,4 +25,4 @@ A bespoke dark editorial portfolio built with **Rust**, **WebAssembly (WASM)**, 
 ## Remaining Assets to Add
 - Place your portrait photo at `assets/swetha-g.jpeg`
 - Place your resume PDF at `assets/Swetha_G_Resume.pdf`
-- Update `swetha-g-placeholder` in `src/config.rs`, `index.html`, and `app.js` if you add a GitHub profile later.
+- GitHub profile is wired to `swethag1788-gif` in `src/config.rs`, `index.html`, and `app.js`. Update these three files if the handle changes.

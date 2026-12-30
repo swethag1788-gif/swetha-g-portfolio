@@ -49,8 +49,8 @@ pub const CONFIG: PortfolioConfig = PortfolioConfig {
     resume_pdf_path: "./assets/Swetha_G_Resume.pdf",
     whatsapp_number: "916281383741",
     linkedin_url: "https://www.linkedin.com/in/swethag2008",
-    github_url: "https://github.com/swetha-g-placeholder",
-    github_username: "swetha-g-placeholder",
+    github_url: "https://github.com/swethag1788-gif",
+    github_username: "swethag1788-gif",
     email: "swetha.g1788@gmail.com",
 };
 
